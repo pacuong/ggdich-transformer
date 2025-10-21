@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+torch==2.3.1
+transformers==4.44.2
+datasets==3.0.1
+sentencepiece==0.2.0
+sacremoses
+accelerate==0.34.2

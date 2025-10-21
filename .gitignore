@@ -1,0 +1,48 @@
+# =============================
+# 🧠 GGDich Transformer Project
+# =============================
+
+# ⚙️ Python cache & venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+
+# 🧱 Model & data (nặng, không push)
+train/trained_model/
+data/
+data-basic.zip
+
+# 🔧 Build & node_modules
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.next/
+
+# 🧩 Cache & logs
+*.log
+*.tmp
+*.swp
+hf_cache/
+.cache/
+*.out
+
+# 🐋 Docker cache
+*.pid
+*.sock
+*.tar
+*.bak
+Dockerfile~
+docker-compose.override.yml
+
+# ⚙️ System/IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 🔐 Env file (chứa biến môi trường)
+.env
