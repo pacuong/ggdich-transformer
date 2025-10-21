@@ -10,6 +10,8 @@ __pycache__/
 .venv/
 env/
 venv/
+train/results/
+
 
 # 🧱 Model & data (nặng, không push)
 train/trained_model/
